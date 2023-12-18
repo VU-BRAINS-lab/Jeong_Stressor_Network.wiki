@@ -1,5 +1,3 @@
-Welcome to the Jeong_Stressor_Network wiki!
-
 **Overview of project**
 
 The present study characterized functional network properties across rest, reward processing, and executive functioning states to deepen our understanding of network-level differences associated with environmental stressors.
