@@ -24,3 +24,6 @@ You can imagine that when you look at a network in its entirety, not all of thes
 First, we determined the top 10% of strongest connections between node pairs and evaluated network properties based on this data - But because this is such a conservative threshold, these connections might not reveal patterns of the network OR it might rival a pattern but you want to confirm its robustness. So next, we evaluated the top 16.67% of strongest connections between node pairs and determine whether those patterns persist OR new patterns emerge when there is more data. We calculated this at the 23% and 30% thresholds. 
 
 Each of these thresholds will be important in determining whether results are significant. Results are considered reliable if they are significant across at least three consecutive thresholds for that network/task. 
+
+# Hierarchical Modeling of Environmental Stressors
+For detailed description on item selection/adjustment, exploratory and confirmatory modeling of environmental stressors, refer to codes and description in [Jeong_Environmental_Bifactor](https://github.com/VU-BRAINS-lab/Jeong_Environmental_Bifactor)
