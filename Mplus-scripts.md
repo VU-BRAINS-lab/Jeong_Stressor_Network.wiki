@@ -20,7 +20,7 @@
 
 # Structural Equation Modeling (SEM): Associations between Environmental Stressor factors & Task Performance
 * In Mplus, use [BehavioralAnalysis_Bifactor_fixed.inp](https://github.com/VU-BRAINS-lab/Jeong_Stressor_Network/blob/main/BehavioralAnalysis_Bifactor_fixed.inp), [BehavioralAnalysis_SecondOrder_General_fixed.inp](https://github.com/VU-BRAINS-lab/Jeong_Stressor_Network/blob/main/BehavioralAnalysis_SecondOrder_General_fixed.inp), and [BehavioralAnalysis_SecondOrder_Subfactors_fixed.inp](https://github.com/VU-BRAINS-lab/Jeong_Stressor_Network/blob/main/BehavioralAnalysis_SecondOrder_Subfactors_fixed.inp) to run SEM and analyze the associations between environmental stressor factors and task performance.
- * Load the subject data from the .dat file
+  * Load the subject data from the .dat file
   * Specifies variable names in the .dat file in the correct order
   * Specifies which variables will be used in the analyses
   * Specifies which variables are categorical
