@@ -11,6 +11,7 @@
   * Specifies the analysis estimator, iterations, and type
     * NOTE: If Mplus returns with an error stating that the minimum coverage was not met, edit a line into this section saying COVERAGE = 0.00001
   * Runs a hierarchical model analysis with environmental stressor variables
+  * Regress covariates out of environmental stressor (latent) variables 
   * Runs SEM models according to the following formula:
      * Bifactor modeling: Network/Task/Threshold/Metric = general environmental stressor + family dynamics + interpersonal support + neighborhood SES deprivation + urbanity + sex + age + race/ethnicity + MRI Coils + psychopathology factors
      * Second-order modeling, general factor: Network/Task/Threshold/Metric = general environmental stressor + sex + age + race/ethnicity + MRI Coils + psychopathology factors
@@ -29,3 +30,9 @@
   * Specifies ID variable
   * Accounts for clustering within families
   * Specifies the analysis estimator, iterations, and type
+  * Runs a hierarchical model analysis with environmental stressor variables
+  * Regress covariates out of environmental stressor (latent) variables 
+  * Runs SEM models according to the following formula:
+     * Bifactor modeling: task performance index = general environmental stressor + family dynamics + interpersonal support + neighborhood SES deprivation + urbanity + sex + age + race/ethnicity + psychopathology factors
+     * Second-order modeling, general factor: task performance index = general environmental stressor + sex + age + race/ethnicity + psychopathology factors
+     * Second-order modeling, subfactors: task performance index = family dynamics + interpersonal support + neighborhood SES deprivation + urbanity + sex + age + race/ethnicity + psychopathology factors
