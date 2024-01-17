@@ -12,7 +12,7 @@
     * NOTE: If Mplus returns with an error stating that the minimum coverage was not met, edit a line into this section saying COVERAGE = 0.00001
   * Runs a hierarchical model analysis with environmental stressor variables
   * Runs SEM models according to the following formula:
-   * Network/Task/Threshold/Metric = general environmental stressor + family dynamics + interpersonal support + neighborhood SES deprivation + urbanity + sex + age + race/ethnicity + MRI Coils + psychopathology factors
+     * Network/Task/Threshold/Metric = general environmental stressor + family dynamics + interpersonal support + neighborhood SES deprivation + urbanity + sex + age + race/ethnicity + MRI Coils + psychopathology factors
 
 * Use R script [FDR_ShenNetwork_Corrections_Bifactor.R](https://github.com/VU-BRAINS-lab/Jeong_Stressor_Network/blob/main/FDR_ShenNetwork_Corrections_Bifactor.R) to run FDR to correct for multiple tests of Shen networks for bifactor results and [FDR_ShenNetwork_Corrections_SecondOrder_General.R](https://github.com/VU-BRAINS-lab/Jeong_Stressor_Network/blob/main/FDR_ShenNetwork_Corrections_SecondOrder_General.R) and [FDR_ShenNetwork_Corrections_SecondOrder_Subfactors.R](https://github.com/VU-BRAINS-lab/Jeong_Stressor_Network/blob/main/FDR_ShenNetwork_Corrections_SecondOrder_Subfactors.R) for second-order results.
 
