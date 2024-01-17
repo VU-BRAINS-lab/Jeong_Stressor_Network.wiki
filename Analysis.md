@@ -1,4 +1,4 @@
-# A Note on Variables
+# A Note on Metric Variables
 There are five metrics (modularity, average shortest path, diameter, local efficiency, small world omega). Besides modularity metric, which is a whole brain measure, you need to look at each of those four metrics (average shortest path, diameter, local efficiency, small world omega) in 8 networks  (subcortical cerebellar, motor, medial frontal, frontoparietal, default mode, visual 2, visual 1, visual association) across four tasks, and across the four thresholds. 
 
 Each variable can be broken down like so: taskThreshold_network_metric
