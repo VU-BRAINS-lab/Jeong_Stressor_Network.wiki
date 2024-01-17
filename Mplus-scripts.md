@@ -1,5 +1,5 @@
 # Structural Equation Modeling (SEM): Associations between Environmental Stressor factors & Network Metrics
-* In Mplus, use the [corresponding variable name.inp](https://github.com/VU-BRAINS-lab/Jeong_Stressor_Network).inp to run SEM and analyze the associations between environmental stressor factors and network metrics. 
+* In Mplus, use the [corresponding variable name.inp](https://github.com/VU-BRAINS-lab/Jeong_Stressor_Network) to run SEM and analyze the associations between environmental stressor factors and network metrics. 
   * Load the subject data from the .dat file
   * Specifies variable names in the .dat file in the correct order
   * Specifies which variables will be used in the analyses
