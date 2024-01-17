@@ -36,3 +36,5 @@
      * Bifactor modeling: task performance index = general environmental stressor + family dynamics + interpersonal support + neighborhood SES deprivation + urbanity + sex + age + race/ethnicity + psychopathology factors
      * Second-order modeling, general factor: task performance index = general environmental stressor + sex + age + race/ethnicity + psychopathology factors
      * Second-order modeling, subfactors: task performance index = family dynamics + interpersonal support + neighborhood SES deprivation + urbanity + sex + age + race/ethnicity + psychopathology factors
+* Use R to run FDR correction
+  p.adjust([obtained p values from Mplus output for all task performance indices], methods="fdr")
